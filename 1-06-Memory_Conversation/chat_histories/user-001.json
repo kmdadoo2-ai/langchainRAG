@@ -1,0 +1,52 @@
+[
+  {
+    "type": "human",
+    "data": {
+      "content": "안녕하세요, 제 이름은 철수입니다.",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "lc_7ff7d1e8-6c24-4147-a74d-6086c0f4ed84"
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "content": "안녕하세요, 철수님! 만나서 반가워요. 😊",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "ai",
+      "name": null,
+      "id": "lc_15268102-0994-4343-a82e-93fa412bcb3b",
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": null
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "제 이름이 뭐죠?",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "human",
+      "name": null,
+      "id": "lc_c88f9bd5-5f1b-45ba-9938-d22b6d810fc3"
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "content": "철수님입니다.",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "type": "ai",
+      "name": null,
+      "id": "lc_a93c0aa2-3c6a-47c1-9294-d68412a4d318",
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": null
+    }
+  }
+]
